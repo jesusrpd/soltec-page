@@ -6,6 +6,7 @@ import {
   ShieldCheck, Users, Clock, Lightbulb, HardHat,
   Trophy, Briefcase, Handshake, Target
 } from 'lucide-react';
+import Image from 'next/image';
 
 export default function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -21,8 +22,9 @@ export default function App() {
           <div className="flex justify-between items-center h-20">
             {/* Logo */}
             <div className="flex-shrink-0 flex items-center gap-2">
-              <div className="bg-emerald-500 text-[#0f172a] p-2 rounded-lg">
-                <Zap size={24} fill="currentColor" />
+              <div className="bg-white text-[#0f172a] p-2 rounded-lg">
+                {/* <Zap size={24} fill="currentColor" /> */}
+                <Image src="/img/logotipo.png" alt="Logo Soltec" width={32} height={32} />
               </div>
               <span className="font-bold text-2xl text-white tracking-tight">SOLTEC<span className="text-emerald-500">.</span></span>
             </div>
@@ -68,7 +70,7 @@ export default function App() {
       <section id="inicio" className="relative pt-20 pb-32 lg:pt-32 lg:pb-40 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1558389186-438424b00a32?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" 
+            src="/img/hero.jpg" 
             alt="Mantenimiento Industrial en modo oscuro" 
             className="w-full h-full object-cover opacity-20"
           />
@@ -328,22 +330,44 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {[
             { 
-              title: "Planta Industrial Bajío", 
-              tag: "Maquinaria", 
-              img: "https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
-              desc: "Reparación crítica de motores de 500HP."
-            },
-            { 
-              title: "Torre Residencial Sky", 
+              title: "Instalación de Plomeria", 
               tag: "Hidráulica", 
-              img: "https://images.unsplash.com/photo-1542013936693-884638332954?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
-              desc: "Instalación de sistema de presión constante."
+              img: "/projects/h1.jpeg",
             },
             { 
-              title: "Centro de Datos Core", 
-              tag: "Eléctrico", 
-              img: "https://images.unsplash.com/photo-1558494949-ef010cbdcc51?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
-              desc: "Redundancia eléctrica y suministro de UPS."
+              title: "Muros anti-humedad", 
+              tag: "Hidráulica", 
+              img: "/projects/h2.jpeg",
+            },
+            { 
+              title: "Sistema de Fontanería", 
+              tag: "Hidráulica", 
+              img: "/projects/h3.jpeg",
+            },
+            { 
+              title: "Cableado Eléctrico", 
+              tag: "Eléctrica", 
+              img: "/projects/r1.jpeg",
+            },
+            { 
+              title: "Guía de cimentación", 
+              tag: "Reparación", 
+              img: "/projects/r2.jpeg",
+            },
+            { 
+              title: "Guía de medidor", 
+              tag: "Eléctrica", 
+              img: "/projects/r3.jpeg",
+            },
+            { 
+              title: "Trampas de agua", 
+              tag: "Materiales", 
+              img: "/projects/s1.jpeg",
+            },
+            { 
+              title: "Sistema de gases", 
+              tag: "Materiales", 
+              img: "/projects/s2.jpeg",
             }
           ].map((project, i) => (
             <div key={i} className="group relative rounded-3xl overflow-hidden border border-slate-800">
@@ -354,7 +378,6 @@ export default function App() {
                   {project.tag}
                 </span>
                 <h4 className="text-2xl font-bold text-white mb-2">{project.title}</h4>
-                <p className="text-slate-400 text-sm">{project.desc}</p>
               </div>
             </div>
           ))}
@@ -438,7 +461,8 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-4 gap-12">
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center gap-2 mb-8">
-              <Zap size={28} className="text-emerald-500" fill="currentColor" />
+              {/* <Zap size={28} className="text-emerald-500" fill="currentColor" /> */}
+              <Image src="/img/logotipo.png" alt="Logo Soltec" width={32} height={32} />
               <span className="font-bold text-2xl text-white tracking-tight">SOLTEC<span className="text-emerald-500">.</span></span>
             </div>
             <p className="text-slate-500 max-w-sm mb-8 leading-relaxed">
@@ -461,7 +485,7 @@ export default function App() {
 
           <div>
             <h4 className="text-white font-bold mb-6 text-sm uppercase tracking-widest">Emergencias</h4>
-            <p className="text-emerald-400 font-black text-lg mb-2">800-SOLTEC-24</p>
+            <p className="text-blue-400 font-black text-lg mb-2">800-SOLTEC-24</p>
             <p className="text-slate-500 text-xs leading-relaxed italic">Atención técnica prioritaria para clientes con póliza de mantenimiento activa.</p>
           </div>
         </div>
